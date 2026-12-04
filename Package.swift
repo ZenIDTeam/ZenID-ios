@@ -51,13 +51,13 @@ let package = Package(
         // All required models are bundled inside this framework
         .binaryTarget(
             name: "ZenID",
-            url: "https://github.com/ZenIDTeam/ZenID-ios/releases/download/5.5.18/ZenID.xcframework.zip", checksum: "a8bb5435d7b7f5a44e95568ada0aba0755fe93b7b1697ba6680c4b1ced148072"),
+            url: "https://github.com/ZenIDTeam/ZenID-ios/releases/download/5.5.19/ZenID.xcframework.zip", checksum: "ddc130b723277a716da81a1fa5e4101576f90988c16d1f30f5f07aa2d4f7e7f8"),
 
         // Azure AI Vision Face UI framework (optional, only needed for MS Liveness)
         // Adds ~140MB to app size
         .binaryTarget(
             name: "AzureAIVisionFaceUI",
-            url: "https://github.com/ZenIDTeam/ZenID-ios/releases/download/5.5.18/AzureAIVisionFaceUI.xcframework.zip", checksum: "4cb242cddf4c1431d5319ba7dd812f7bc530e4887063c72a6d53d0e8fa2a424c"),
+            url: "https://github.com/ZenIDTeam/ZenID-ios/releases/download/5.5.19/AzureAIVisionFaceUI.xcframework.zip", checksum: "c322c4b3946b3989dbe2fc575275e2081ba4d1c01c7ceb52fe11691298950c6a"),
 
         // MS Liveness integration helpers (SwiftUI + UIKit). Source target — it depends on
         // AzureAIVisionFaceUI, so it ships only in the ZenIDFull product; the Lite ZenID
@@ -70,4 +70,4 @@ let package = Package(
     ]
 )
 
-// download_frameworks.sh manual-integration source: OpenSSL.xcframework.zip url: "https://github.com/ZenIDTeam/ZenID-ios/releases/download/5.5.18/OpenSSL.xcframework.zip", checksum: "6005f1245bfcc0034b08c7f372941ed7314f275b6de039b7c3abbbd98042b386"
+// download_frameworks.sh manual-integration source: OpenSSL.xcframework.zip url: "https://github.com/ZenIDTeam/ZenID-ios/releases/download/5.5.19/OpenSSL.xcframework.zip", checksum: "d65b62e104046bf5e61b6668e20a5e418dbcb5c7702890e0ef95aced98dee929"
